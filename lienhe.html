@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>联系我们 / Liên Hệ Cửa Hàng - 吵吵小兽 Boo Plushies</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-cream: #FAF6F0;
+    --card-bg: #FFFFFF;
+    --text-dark: #4A3B32;
+    --text-muted: #7D6B5D;
+    --accent-pink: #F6D6D6;
+    --accent-blue: #D6E6F2;
+    --accent-yellow: #F9EBC8;
+    --border-soft: #EDE4D8;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.6;
+    padding: 40px 20px;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  /* Phần Tiêu đề trên cùng */
+  .header-section {
+    text-align: center;
+    margin-bottom: 42px;
+  }
+
+  .sub-tag {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .main-title {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 14px;
+  }
+
+  .desc-vi {
+    font-size: 15px;
+    color: var(--text-muted);
+    max-width: 680px;
+    margin: 0 auto 6px;
+  }
+
+  .desc-zh {
+    font-size: 14px;
+    color: var(--text-muted);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  /* Lưới 2 cột: Thông tin & Bản đồ */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 28px;
+    align-items: stretch;
+  }
+
+  .card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 8px 24px rgba(74, 59, 50, 0.05);
+    overflow: hidden;
+  }
+
+  /* Cột trái: Thông tin cửa hàng */
+  .info-card {
+    padding: 34px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .shop-name {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+
+  .shop-role {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px dashed var(--border-soft);
+  }
+
+  .info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+  }
+
+  .info-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .icon-box {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 18px;
+  }
+
+  .icon-pin { background-color: var(--accent-pink); }
+  .icon-time { background-color: var(--accent-blue); }
+  .icon-mail { background-color: var(--accent-yellow); }
+
+  .info-label {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text-dark);
+    margin-bottom: 3px;
+  }
+
+  .info-text {
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  /* Cột phải: Bản đồ */
+  .map-card {
+    position: relative;
+    min-height: 380px;
+  }
+
+  .map-card iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    border: 0;
+    display: block;
+  }
+
+  .map-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 10px 14px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border-soft);
+    pointer-events: none;
+  }
+
+  .map-badge-title {
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--text-dark);
+  }
+
+  .map-badge-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Chân trang nhỏ */
+  .footer-note {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  /* Responsive cho điện thoại */
+  @media (max-width: 768px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+    .main-title {
+      font-size: 28px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header-section">
+    <div class="sub-tag">VISIT OUR WORKSHOP · BOO PLUSHIES</div>
+    <h1 class="main-title">联系我们 / Liên Hệ Cửa Hàng</h1>
+    <p class="desc-vi">Ghé thăm góc thủ công nhỏ của 吵吵小兽 (Boo Plushies) hoặc nhắn tin cho chúng mình để được tư vấn mẫu móc khóa len tự vệ phù hợp nhất.</p>
+    <p class="desc-zh">欢迎莅临吵吵小兽手作工坊挑选心仪挂件，或随时通过邮箱联系我们获取一对一咨询。</p>
+  </div>
+
+  <div class="contact-grid">
+    <!-- Cột thông tin bên trái -->
+    <div class="card info-card">
+      <div class="shop-name">吵吵小兽 · Boo Plushies</div>
+      <div class="shop-role">Phụ trách tư vấn & CSKH / 客服专员：Lê Thị Ánh Dương (映阳)</div>
+
+      <div class="info-item">
+        <div class="icon-box icon-pin">📍</div>
+        <div>
+          <div class="info-label">门店地址 / Địa chỉ Cửa hàng</div>
+          <div class="info-text">
+            Số 280 An Dương Vương, Phường 4, Quận 5, TP. Hồ Chí Minh<br>
+            越南胡志明市第五郡第四坊安阳王路280号（靠近胡志明市师范大学）
+          </div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="icon-box icon-time">🕒</div>
+        <div>
+          <div class="info-label">营业时间 / Giờ mở cửa</div>
+          <div class="info-text">
+            08:30 – 20:00 (Thứ 2 đến Thứ 7 / 周一至周六营业)
+          </div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="icon-box icon-mail">✉️</div>
+        <div>
+          <div class="info-label">联系邮箱 / Email Đặt Hàng & Hỗ Trợ</div>
+          <div class="info-text">
+            booplushies.craft@gmail.com<br>
+            *(Lưu ý: Không công khai SĐT cá nhân theo quy định bảo mật)*
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cột bản đồ bên phải -->
+    <div class="card map-card">
+      <div class="map-badge">
+        <div class="map-badge-title">🧸 吵吵小兽 · Boo Plushies</div>
+        <div class="map-badge-sub">280 An Dương Vương, Quận 5, TP.HCM</div>
+      </div>
+      <iframe 
+        src="https://www.google.com/maps?q=280+An+Duong+Vuong,+Phuong+4,+Quan+5,+Ho+Chi+Minh&output=embed" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    Bài tập học phần CHIN1826 – Không phải cửa hàng thật | Thiết kế bởi Lê Thị Ánh Dương
+  </div>
+</div>
+
+</body>
+</html>
